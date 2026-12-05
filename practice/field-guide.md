@@ -15,3 +15,5 @@ Use this page when you need a check, not a whole evaluation program. Start witho
 | Tool allegedly completed a consequential action | Authorized action, trusted trace, fresh state | Reconcile all three before retrying | Stop or escalate if authority or outcome is unknown |
 
 If time is short, narrow what you rely on rather than certifying the whole output. The [full first worked chapter](../chapters/01-make-the-claim-testable.md) explains the machinery; the [workflow chapter](../chapters/05-audit-the-workflow.md) handles a claim with actual consequences.
+
+For a short rehearsal, try [Agreement is not independent evidence](agreement-is-not-independent.md): three outputs agree because they share a calculation that measures the wrong quantity.

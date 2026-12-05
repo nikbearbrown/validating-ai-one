@@ -23,21 +23,21 @@ Start with [Make the claim small enough to check](chapters/01-make-the-claim-tes
 
 ## How to teach or study it
 
-Start with the [figure-reading first attempt](practice/first-attempt.md). The sequence moves from one checkable claim to errors in a deployed workflow, so the [capstone](practice/capstone.md) asks for a decision with evidence rather than just a score. The [transfer check](practice/transfer.md) changes the evidence; the [field guide](practice/field-guide.md) condenses the checks for working use. Fixtures are fictional and do not validate a deployed system.
+Start with the [figure-reading first attempt](practice/first-attempt.md). The sequence moves from one checkable claim to errors in a deployed workflow, so the [capstone](practice/capstone.md) asks for a decision with evidence rather than just a score. The [transfer check](practice/transfer.md) changes the evidence; the [field guide](practice/field-guide.md) condenses the checks for working use. The [shared-calculation exercise](practice/agreement-is-not-independent.md) asks whether a narrative, a table and a script really supply independent support. Fixtures are fictional and do not validate a deployed system.
 
 ## What’s in this repo
 
 | Resource | Link | Coverage | Status |
 | --- | --- | --- | --- |
 | Manuscript | [README.md](chapters/README.md) | 5 written chapters | Compact rough draft |
-| Teaching activities and assessment | [README.md](practice/README.md) | 4 docs: first attempt, transfer, capstone, field guide | Draft |
+| Teaching activities and assessment | [README.md](practice/README.md) | First attempt, transfer, capstone, field guide, and shared-calculation exercise | Draft |
 | Figures | [library-visits.svg](figures/library-visits.svg) | 1 source SVG | Included |
 | Datasets | [README.md](fixtures/README.md) | 3 synthetic files: 2 CSV, 1 JSON | Included |
 | Code | [README.md](lab/README.md), [README.md](tests/README.md) | 2 checkers and 2 test modules | Python 3.9+ |
 | Blueprint or syllabus | — | — | Not found |
 | Slides | — | — | Not found |
 | Standalone quizzes | — | — | Not found |
-| Separate answer-key file | — | — | Not found |
+| Separate answer key | [Worked key](practice/agreement-worked-key.md) | Shared-calculation exercise | Open practice |
 | Videos | — | — | Not found |
 | Web or download edition | — | — | Not found |
 
